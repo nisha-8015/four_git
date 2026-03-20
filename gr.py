@@ -1,1 +1,5 @@
 print("haii")
+print("multi",3*4)
+print("add",3+3)
+print("sub",16-8)
+print("welcome")
